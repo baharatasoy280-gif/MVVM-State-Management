@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.ui.Modifier
+import com.example.mvvmvedurumyonetimi.ders10.SayiTahminEkrani
 
 import com.example.mvvmvedurumyonetimi.ders5.kumbara.AkilliKumbaraEkrani
 import com.example.mvvmvedurumyonetimi.ders6.D564_HavaDurumuEkrani
@@ -56,7 +57,10 @@ class MainActivity : ComponentActivity() {
                     //  D584_KuponEkrani(modifier = Modifier.padding(innerPadding))
                 //    D585_SifreliKasaEkrani(modifier = Modifier.padding(innerPadding))
                     //Ders 9
-                    D594_GirisEkrani(modifier = Modifier.padding(innerPadding))
+                //    D594_GirisEkrani(modifier = Modifier.padding(innerPadding))
+                 //   D594_GirisEkrani(modifier = Modifier.padding(innerPadding))
+                    //Ders 10
+                    SayiTahminEkrani(modifier = Modifier.padding(innerPadding))
 
 
                 }
